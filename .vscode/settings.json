@@ -1,0 +1,9 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "chat.tools.terminal.autoApprove": {
+        "/^source \\.venv/bin/activate && which python && python -V$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
